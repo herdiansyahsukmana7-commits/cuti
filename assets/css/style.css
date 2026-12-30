@@ -36,10 +36,36 @@ body {
       padding: 3px 6px;
       vertical-align: top;
     }
+    /* Input formulir pengajuan cuti */
+    .fc-input {
+      width: 100%;
+      padding: 0.5rem 0.75rem;
+      border-radius: 0.5rem;
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      font-size: 12px;
+    }
+    .fc-input:focus { outline: none; border-color: #0f766e; box-shadow: 0 0 0 2px rgba(15,118,110,.2); }
+    .fc-radio {
+      display: flex; align-items: center; gap: .6rem;
+      padding: .6rem .8rem; border: 1px solid #e2e8f0; border-radius: .5rem;
+      cursor: pointer; font-size: 12px; color: #1e293b;
+    }
+    .fc-radio:has(input:checked) { border-color: #0f766e; background: #f0fdfa; }
+    .btn-status-peg.active { background: #fff; color: #0f172a; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+
+    /* Dokumen cetak F4 (215 x 330 mm) */
+    .print-sheet.f4 { font-family: Arial, Helvetica, sans-serif; font-size: 11px; }
+    .print-sheet.f4 .print-table { font-size: 11px; margin-bottom: 8px; }
+    .print-sheet.f4 .print-table td { padding: 4px 6px; vertical-align: middle; }
+    .print-sheet.f4 .sec td.sec-h { font-weight: bold; }
+    .print-sheet.surat-izin { font-family: 'Times New Roman', Times, serif; font-size: 13px; }
+    .ttd-img { max-height: 55px; max-width: 160px; display: block; margin: 0 auto; }
+
     @media print {
       @page {
-        size: A4 portrait;
-        margin: 12mm 14mm;
+        size: 215mm 330mm;
+        margin: 12mm 15mm;
       }
       body * {
         visibility: hidden;
